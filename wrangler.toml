@@ -1,0 +1,9 @@
+name = "pms-control-center"
+compatibility_date = "2026-12-21"
+workers_dev = true
+
+# Cloudflare Workers Static Assets
+# مسیر باید نسبت به محل همین فایل wrangler.toml باشد.
+[assets]
+directory = "./public"
+binding = "ASSETS"
