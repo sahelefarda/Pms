@@ -6,4 +6,3 @@ workers_dev = true
 # مسیر باید نسبت به محل همین فایل wrangler.toml باشد.
 [assets]
 directory = "./public"
-binding = "ASSETS"
