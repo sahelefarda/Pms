@@ -96,14 +96,14 @@ workers_dev = true
 
 [assets]
 directory = "./public"
-binding = "ASSETS"
 ```
 
 - `name`: نام Worker در Cloudflare؛ در صورت تغییر، نام باید با نام مورد نظر شما هماهنگ شود.
 - `compatibility_date`: تاریخ نسخه سازگاری محیط Worker.
 - `workers_dev`: انتشار روی زیردامنه `workers.dev` را فعال می‌کند.
 - `assets.directory`: پوشه‌ای که فایل‌های قابل انتشار سایت در آن قرار دارند.
-- `assets.binding`: نام Binding داخلی برای دسترسی Worker به دارایی‌های استاتیک؛ در این پروژه منطق Worker سفارشی از آن استفاده نمی‌کند، اما تعریف آن برای پیکربندی صریح دارایی‌ها نگه داشته شده است.
+
+> در این پروژه Worker فقط فایل‌های استاتیک را ارائه می‌کند و اسکریپت Worker سفارشی ندارد؛ بنابراین نباید `assets.binding` تعریف شود. افزودن Binding در حالت assets-only باعث خطای `Cannot use assets with a binding in an assets-only Worker` می‌شود.
 
 ## رفع خطاهای رایج
 
